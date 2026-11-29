@@ -35,16 +35,21 @@ Use code with caution.
 - create a self hosted runner on github which will run the virtual server we have on our EC2 instance.
 
 • Workflow Diagram:
-	• Github (docker image) \(\rightarrow \) ECR (Repo) \(\rightarrow \) EC2 (Server)
+	• Github (docker image) ----> ECR (Repo) -----> EC2 (Server)
 	• Self-hosted runner: to push any changes to server
 	• IAM USER provides:
 (A .csv file from ECR / IAM):
-		• AWS-ACCESS-KEY-ID
-		• AWS-SECRET-ACCESS-KEY
-		• AWS-REGION
+	• AWS-ACCESS-KEY-ID
+	
+	• AWS-SECRET-ACCESS-KEY
+	
+	• AWS-REGION
+	
 (Copy from ECR profile / repo):
-		• AWS-ECR-LOGIN-URI
-		• ECR-REPOSITORY-NAME
+	• AWS-ECR-LOGIN-URI
+		
+	• ECR-REPOSITORY-NAME
+	
 	• (Note: We need to create 5 secrets in Github repo)
 
 
