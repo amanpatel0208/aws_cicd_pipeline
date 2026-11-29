@@ -36,9 +36,13 @@ Use code with caution.
 
 • Workflow Diagram:
 	• Github (docker image) ----> ECR (Repo) -----> EC2 (Server)
+	
 	• Self-hosted runner: to push any changes to server
+	
 	• IAM USER provides:
+	
 (A .csv file from ECR / IAM):
+
 	• AWS-ACCESS-KEY-ID
 	
 	• AWS-SECRET-ACCESS-KEY
@@ -46,6 +50,7 @@ Use code with caution.
 	• AWS-REGION
 	
 (Copy from ECR profile / repo):
+
 	• AWS-ECR-LOGIN-URI
 		
 	• ECR-REPOSITORY-NAME
