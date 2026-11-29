@@ -13,15 +13,23 @@
 • EC2 - It is used to create a virtual server on the cloud. (Virtual computer in the cloud which has RAM, CPU, and storage to run our software 24/7)
 • Docker setup in EC2 (we need to install certain packages to setup the Linux server)
 
-	• Optional:bash
-sudo apt-get update -y
-sudo apt-get upgrade
+• Optional:bash
+	
+	sudo apt-get update -y
+
+	sudo apt-get upgrade
+
 Use code with caution.
-	• Required:bash
-curl -fsSL https://docker.com -o get-docker.sh   # (install the dependencies of docker in Linux machine)
-sudo sh get-docker.sh                               # (providing admin access)
-sudo usermod -aG docker ubuntu                      # (replacing sudo with docker command)
-newgrp docker
+• Required:bash
+	
+	curl -fsSL https://docker.com -o get-docker.sh   # (install the dependencies of docker in Linux machine)
+
+	sudo sh get-docker.sh                               # (providing admin access)
+
+	sudo usermod -aG docker ubuntu                      # (replacing sudo with docker command)
+
+	newgrp docker
+
 Use code with caution.
 
 - create a self hosted runner on github which will run the virtual server we have on our EC2 instance.
